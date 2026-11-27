@@ -1,0 +1,1 @@
+An RC522 RFID reader connects to an Arduino Uno via SPI: SDA/SS → D10, SCK → D13, MOSI → D11, MISO → D12, RST → D9, 3.3V → 3.3V, and GND → GND.
